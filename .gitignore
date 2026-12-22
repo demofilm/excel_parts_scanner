@@ -1,0 +1,11 @@
+# build output
+bin/
+obj/
+PartScanner-app/
+*.user
+.vs/
+
+# personal data: inventory, backups, downloaded datasheets
+*.xlsx
+backup/
+Datasheets/
